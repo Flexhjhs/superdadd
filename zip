@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SuperDaddy | Meme Coin</title>
+  <meta name="description" content="SuperDaddy is a culture‑first meme coin inspired by Superman’s iconic aura farming moments." />
+  <meta name="keywords" content="SuperDaddy, memecoin, Solana, crypto, meme token, Superman, aura farming" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Social Sharing Meta -->
+  <meta property="og:title" content="SuperDaddy | Meme Coin" />
+  <meta property="og:description" content="SuperDaddy is a culture‑first meme coin built around Superman’s solar aura farming rituals." />
+  <meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta property="og:type" content="website" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SuperDaddy | Meme Coin" />
+  <meta name="twitter:description" content="SuperDaddy — the aura farming meme coin on Solana. Inspired by Superman, powered by memes." />
+  <meta name="twitter:image" content="https://yourdomain.com/og-image.jpg" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 800px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background: #ff5e62;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      transition: background 0.3s ease;
+    }
+
+    .buttons a:hover {
+      background: #ff9966;
+    }
+
+    @media (min-width: 600px) {
+      .buttons {
+        flex-direction: row;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>☀️ SuperDaddy — The Aura‑Farming Meme Coin</h1>
+  <p>
+    SuperDaddy is a culture‑first meme coin built around five iconic Superman “aura farming” moments — moments where he stores, amplifies, and releases solar energy. We turn those moments into crypto rituals: Sunbeds (staking XP), Super‑Flare (burns + cooldown), Prime Epochs (seasonal events), and Close‑Carry bundles. Pure meme energy. No promises. Just vibes.
+  </p>
+  <div class="buttons">
+    <a href="https://x.com/i/communities/1950953109653754266" target="_blank">Twitter</a>
+    <a href="https://t.me/SUPERMANDADDY1" target="_blank">Telegram</a>
+  </div>
+</body>
+</html>
